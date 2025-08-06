@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Hydrile MBIAKOP TAPTCHOU</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <a href="index.html" class="back-link">← Retour au portfolio</a>
+        <h1>Contactez-moi</h1>
+    </header>
+    <main>
+        <form id="contactForm" novalidate>
+            <div class="form-group">
+                <label for="prenom">Prénom <span>*</span></label>
+                <input type="text" id="prenom" name="prenom" required>
+                <span class="error-message" id="error-prenom"></span>
+            </div>
+            <div class="form-group">
+                <label for="nom">Nom <span>*</span></label>
+                <input type="text" id="nom" name="nom" required>
+                <span class="error-message" id="error-nom"></span>
+            </div>
+            <div class="form-group">
+                <label for="email">Email <span>*</span></label>
+                <input type="email" id="email" name="email" required>
+                <span class="error-message" id="error-email"></span>
+            </div>
+            <div class="form-group">
+                <label for="objet">Objet</label>
+                <select id="objet" name="objet">
+                    <option value="Demande d’alternance">Demande d’alternance</option>
+                    <option value="Proposition de projet">Proposition de projet</option>
+                    <option value="Autre">Autre</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="message">Message <span>*</span></label>
+                <textarea id="message" name="message" minlength="20" rows="5" required></textarea>
+                <span class="error-message" id="error-message"></span>
+            </div>
+            <button type="submit" class="btn">Envoyer</button>
+            <div id="form-success" class="form-success"></div>
+        </form>
+    </main>
+    <footer>
+        © 2025 Hydrile MBIAKOP TAPTCHOU
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
